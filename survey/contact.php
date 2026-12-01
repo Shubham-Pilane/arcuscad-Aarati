@@ -157,15 +157,14 @@ if ($action == 'calc') {
                     </div>
                     <div class="footer-contact-info text-dark mb-3">
                         <i class="fas fa-envelope text-warning me-2"></i> <strong>Email inquiries:</strong><br>
-                        info@arcuscad.com<br>
-                        services@arcuscad.com
+                        info@arcuscad.com
                     </div>
                 </div>
                 
                 <div class="card border-0 bg-light p-4 mb-4">
                     <h3 class="h4 mb-3 text-primary"><i class="far fa-clock text-warning me-2"></i> Working Hours</h3>
                     <ul class="list-unstyled mb-0">
-                        <li class="d-flex justify-content-between mb-2"><span>Monday - Saturday</span> <strong>7:30 AM - 4:30 PM</strong></li>
+                        <li class="d-flex justify-content-between mb-2"><span>Monday - Saturday</span> <strong>7:30 AM - 5:00 AM</strong></li>
                         <li class="d-flex justify-content-between"><span>Sunday</span> <strong class="text-muted">Closed</strong></li>
                     </ul>
                     <div class="alert alert-warning mt-3 py-2 small mb-0">

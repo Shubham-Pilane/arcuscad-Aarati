@@ -62,7 +62,7 @@ if (!isset($active_page)) {
         "postalCode": "400001",
         "addressCountry": "IN"
       },
-      "openingHours": "Mo-Sa 07:30-16:30",
+      "openingHours": "Mo-Sa 07:30-05:00",
       "sameAs": [
         "https://www.linkedin.com/company/arcuscad",
         "https://www.facebook.com/arcuscad",
@@ -78,11 +78,10 @@ if (!isset($active_page)) {
         <div class="container d-flex justify-content-between align-items-center">
             <div>
                 <span class="me-3"><i class="fas fa-phone-alt me-1 text-warning"></i> +91 8766504113</span>
-                <span class="me-3"><i class="fas fa-envelope me-1 text-warning"></i> info@arcuscad.com</span>
-                <span><i class="fas fa-envelope me-1 text-warning"></i> services@arcuscad.com</span>
+                <span><i class="fas fa-envelope me-1 text-warning"></i> info@arcuscad.com</span>
             </div>
             <div>
-                <a href="contact.php" class="me-3"><i class="far fa-clock me-1 text-warning"></i> Mon-Sat: 7:30 AM - 4:30 PM</a>
+                <a href="contact.php" class="me-3"><i class="far fa-clock me-1 text-warning"></i> Mon-Sat: 7:30 AM - 5:00 AM</a>
                 <a href="https://www.linkedin.com/company/arcuscad" target="_blank" class="ms-2"><i class="fab fa-linkedin-in"></i></a>
                 <a href="https://facebook.com/arcuscad" target="_blank" class="ms-2"><i class="fab fa-facebook-f"></i></a>
                 <a href="https://instagram.com/arcuscad" target="_blank" class="ms-2"><i class="fab fa-instagram"></i></a>

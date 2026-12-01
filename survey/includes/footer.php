@@ -56,9 +56,6 @@
                     <div class="footer-contact-info">
                         <i class="fas fa-envelope"></i> info@arcuscad.com
                     </div>
-                    <div class="footer-contact-info">
-                        <i class="fas fa-envelope"></i> services@arcuscad.com
-                    </div>
                     
                     <!-- Newsletter Signup -->
                     <div class="mt-4">
