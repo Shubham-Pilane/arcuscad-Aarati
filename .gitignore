@@ -1,0 +1,11 @@
+# Server-only credentials & environment files
+survey/includes/db_config.php
+survey/includes/mail_config.php
+.env
+.env.*
+
+# Runtime logs, uploads & temporary staging
+survey/error_log
+survey/logs/
+survey/uploads/
+_deploy_stage/

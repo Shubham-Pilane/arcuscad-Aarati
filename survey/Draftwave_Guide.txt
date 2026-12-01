@@ -1,0 +1,403 @@
+Draftwave Website Development Guide
+Company Overview
+Company Name: Draftwave
+Website: www.draftwave.com
+Industry: Land Surveying Support Services / CAD Drafting Outsourcing
+Target Market: Licensed Land Surveyors and Surveying Firms in the United States
+Core Service: Professional CAD drafting services for land surveying companies
+Brand Positioning
+Tagline Options
+"The Wave of Precision"
+"Draft Smarter. Deliver Faster."
+Value Proposition
+Draftwave provides US land surveyors with reliable, accurate, and cost-effective drafting solutions, enabling surveying firms to focus on fieldwork and client relationships while we handle the technical drafting workload.
+Brand Voice
+Professional yet approachable
+Technical expertise without jargon overload
+Trustworthy and reliable
+Solution-oriented
+Website Structure
+Primary Navigation Menu
+Menu Item
+Description
+Home
+Landing page with hero section and overview
+Services
+Comprehensive list of drafting services
+About Us
+Company story, team, mission, and values
+Why Choose Us
+Draftwave delivers accurate, fast, and scalable CAD drafting support tailored to US surveying standards, helping surveying firms increase productivity and meet project deadlines with confidence.
+Portfolio/Work Samples
+Gallery of completed projects
+Pricing
+Service packages or quote request
+Contact Us
+Contact form, email, phone, location
+Page-by-Page Content Specifications
+1. Home Page
+Hero Section
+Headline: "Professional CAD Drafting for US Land Surveyors"
+Subheadline: "Accurate, timely, and cost-effective drafting solutions that help your surveying firm scale without limits"
+Primary CTA Button: "Get a Free Quote"
+Secondary CTA Button: "View Our Services"
+Background: High-quality image or animation related to surveying/drafting (blueprints, CAD screens, survey equipment)
+Key Statistics SectionDisplay impressive metrics such as:
+Years of experience
+Projects completed
+Surveyor clients served
+Average turnaround time (24hrs-48hrs)
+Accuracy rate (e.g., 99.9%)
+Services OverviewBrief cards or tiles showcasing each service category with icons:
+Boundary Survey Drafting
+Topographic Survey Drafting
+ALTA/NSPS Survey Drafting
+As-Built Survey Drafting
+Tree Location Survey Drafting
+Utility Survey Drafting
+Residential Mortgage Survey Drafting
+Each card links to the detailed service page.
+Why Choose Draftwave SectionHighlight 4–6 key differentiators:
+US surveying standards expertise
+Quick turnaround times (24–48 hours)
+Dedicated drafters team
+Saving costs (40%-60%)
+Scalable capacity
+Free Trial (Test Us at Zero Dollar)
+How It Works SectionSimple 3–4 step process:
+Submit your Input data
+We draft to your specifications
+Two stage QC (Following Checklist)
+Final deliverables (DWG. PDF)
+Client TestimonialsRotating carousel or grid of testimonials from surveying professionals with:
+Quote text
+Client name
+Company name
+Location (City, State)
+Star rating (if applicable)
+Trusted By SectionLogos of surveying firms served (with permission) or generic "Trusted by 100+ surveying firms across the US"
+CTA Banner"Ready to streamline your drafting workflow? Contact us today for a free consultation."
+Footer
+Quick links to all main pages
+Contact information
+Social media links
+Privacy Policy / Terms of Service
+Copyright notice
+2. Services Page
+Main Services Header"Comprehensive Drafting Services for Every Survey Type"
+Individual Service SectionsCreate detailed sections for each service:
+Boundary Survey Drafting
+Description of service
+What we deliver (plat maps, legal descriptions support, etc.)
+File formats supported (DWG, DXF, PDF, etc.)
+Typical turnaround time (24HRS)
+Sample image/thumbnail
+Topographic Survey Drafting
+Contour mapping
+Elevation data representation
+Surface modeling
+Integration with GIS systems
+ALTA/NSPS Land Title Survey Drafting
+Compliance with current ALTA/NSPS standards
+Table A optional items support
+Title commitment review integration
+Zoning and setback illustration
+As-Built Survey Drafting
+Existing conditions documentation
+Building footprint mapping
+Site improvement documentation
+Comparison with original plans
+Tree Location Survey Drafting
+Tree inventory mapping
+Species identification labelling
+Canopy spread illustration
+Protected tree designation
+Utility Survey Drafting
+Underground utility mapping
+Above-ground utility documentation
+SUE (Subsurface Utility Engineering) support
+Utility conflict analysis
+Residential Mortgage Survey Drafting
+Mortgage inspection drawings
+Improvement location certificates
+Lender-compliant formats
+Fast turnaround for closings
+Additional Services Section
+Subdivision platting
+Easement exhibits
+Right-of-way mapping
+Flood elevation certificates
+Legal description writing support
+GIS data conversion
+3. About Us Page
+Our Story
+Company founding narrative
+Mission to support US surveyors
+Growth journey and milestones
+Mission Statement"To empower land surveying professionals with exceptional drafting support, enabling them to deliver superior results to their clients while optimizing their operations."
+Vision Statement"To be the most trusted drafting partner for land surveyors across the United States."
+Core Values
+Accuracy: Every line, every measurement, every detail matters
+Reliability: Consistent quality and on-time delivery
+Partnership: We succeed when our clients succeed
+Innovation: Continuously improving our processes and technology
+Integrity: Transparent communication and ethical practices
+Team Section
+Leadership profiles with photos
+Brief bios highlighting surveying/drafting expertise
+Professional certifications and qualifications
+Why We Focus on US Surveyors
+Deep understanding of US surveying standards
+Familiarity with state-specific requirements
+Knowledge of ALTA/NSPS standards
+Understanding of typical client expectations
+4. Industries/Sectors Page
+Header: "Serving Surveying Professionals Across All Sectors"
+Sectors We Serve:
+Sector
+Description
+Residential Surveying
+Supporting surveyors serving homeowners, developers, and real estate transactions
+Commercial Surveying
+Large-scale commercial development and property surveys
+Civil Engineering Firms
+Drafting support for engineering projects
+Municipal/Government
+Public works and government survey projects
+Oil & Gas
+Pipeline and energy sector surveying support
+Telecommunications
+Tower site and right-of-way surveys
+Environmental
+Environmental assessment survey drafting
+5. Portfolio/Work Samples Page
+Introduction"See the quality and precision we bring to every project"
+Gallery OrganizationOrganize samples by survey type:
+Boundary Survey Samples
+ALTA Survey Samples
+Topographic Survey Samples
+As-Built Survey Samples
+Other Survey Types
+Sample Display FormatEach sample should show:
+Thumbnail image (redacted/anonymized)
+Survey type
+Brief project description
+Key challenges addressed
+Turnaround time
+Note: Include disclaimer about client confidentiality and that samples are shown with permission or are anonymized.
+6. Pricing Page
+Approach Options:
+Option: Custom Quote Focus"Every project is unique. Contact us for a customized quote based on your specific requirements."
+Include:
+Quote request form
+Factors that affect pricing (complexity, types of survey)
+Volume discount information
+Subscription/retainer options for regular clients
+7. Resources Page
+Blog SectionRegular articles on topics such as:
+"Understanding ALTA/NSPS Survey Requirements"
+"How to Prepare Field Data for Efficient Drafting"
+"Common Boundary Survey Drafting Mistakes to Avoid"
+"Technology Trends in Land Surveying"
+"State-Specific Surveying Regulations Guide"
+FAQs SectionComprehensive Q&A covering:
+How to submit projects
+Supported file formats
+Revision policies
+Data security measures
+Communication processes
+Turnaround times
+Downloadable Resources
+Project submission checklist
+File format guidelines
+Sample deliverable templates
+Onboarding guide for new clients
+GlossaryTechnical terms glossary for reference
+8. Contact Us Page
+Contact Information
+Email address
+Phone number (US-based or toll-free)
+Business hours (in US time zones)
+Physical address (if applicable)
+Contact Form Fields:
+Name
+Company name
+Email
+Phone
+Survey type (dropdown)
+Project description
+Preferred contact method
+How did you hear about us?
+File upload option
+Map IntegrationGoogle Maps embed showing office location (if applicable)
+Response Time Commitment"We respond to all inquiries within 24 hours during business days"
+Design Specifications
+Color Palette
+Color
+Hex Code
+Usage
+Primary Blue
+#1E3A5F
+Headers, primary buttons, main accents
+Secondary Teal
+#2E8B8B
+Secondary elements, highlights
+Accent Orange
+#E67E22
+CTAs, important highlights
+Light Gray
+#F5F5F5
+Backgrounds, sections
+Dark Gray
+#333333
+Body text
+White
+#FFFFFF
+Backgrounds, contrast
+Typography
+Element
+Font Suggestion
+Weight
+Size
+Headings
+Montserrat or Poppins
+Bold (700)
+H1: 48px, H2: 36px, H3: 28px
+Body Text
+Open Sans or Roboto
+Regular (400)
+16px
+Navigation
+Montserrat
+Semi-bold (600)
+14px
+Buttons
+Montserrat
+Bold (700)
+14px
+Imagery Style
+Professional and technical
+Blueprint/drafting aesthetic
+Survey equipment and fieldwork
+CAD software screenshots (anonymized)
+Team photos (professional headshots)
+Aerial/drone imagery of surveyed properties
+Icons
+Use consistent icon set (suggest Font Awesome or custom icons) for:
+Service categories
+Process steps
+Features/benefits
+Contact methods
+Technical Requirements
+Responsive Design
+Desktop (1920px, 1440px, 1280px)
+Tablet (768px, 1024px)
+Mobile (375px, 414px)
+Performance
+Page load time under 3 seconds
+Optimized images (WebP format with fallbacks)
+Lazy loading for images below the fold
+Minified CSS and JavaScript
+SEO Requirements
+Unique meta titles and descriptions for each page
+Proper heading hierarchy (H1, H2, H3)
+Alt text for all images
+Schema markup for local business
+XML sitemap
+Robots.txt optimization
+Security
+SSL certificate (HTTPS)
+Secure contact form with spam protection
+Regular security updates
+GDPR/CCPA compliance considerations
+Integrations
+Google Analytics 4
+Google Tag Manager
+CRM integration (if applicable)
+Live chat widget (optional)
+Email marketing integration
+Key Features to Include
+Client Portal (Future Phase)
+Secure login for clients
+Project submission interface
+Project status tracking
+File download center
+Invoice/payment history
+Live Chat
+Real-time support during business hours
+Chatbot for after-hours inquiries
+Integration with team communication tools
+Quote Calculator (Optional)
+Interactive tool for instant estimates
+Based on survey type, complexity, and turnaround
+Scheduling Tool
+Calendar integration for consultations
+Time zone automatic adjustment
+Content Tone and Messaging Guidelines
+Do's
+Use clear, professional language
+Highlight benefits, not just features
+Include specific data points and metrics
+Address pain points surveyors face
+Use industry terminology appropriately
+Include strong calls-to-action
+Don'ts
+Avoid overly technical jargon without explanation
+Don't make unrealistic promises
+Avoid generic stock photos when possible
+Don't bury contact information
+Avoid walls of text without visual breaks
+SEO Keyword Strategy
+Primary Keywords
+Land survey drafting services
+CAD drafting for surveyors
+ALTA survey drafting
+Boundary survey drafting
+Survey outsourcing services
+Land surveyor support services
+Secondary Keywords
+Topographic survey drafting
+As-built survey CAD
+Utility survey mapping
+Residential mortgage survey drafting
+Survey drafting outsourcing USA
+Professional survey drafting
+Long-tail Keywords
+Outsource land survey drafting services
+ALTA NSPS survey drafting company
+Fast turnaround survey drafting
+Affordable survey drafting services
+US land surveyor drafting support
+Competitor Analysis Summary
+Based on review of competitor websites (landdrafters.com, thedraftrack.com, primaverse.com, gsourcedtata.com, aidedo.com, geo-nectar.com):
+Common Strengths to Emulate
+Clear service categorization
+Professional, clean designs
+Strong emphasis on turnaround times
+Client testimonials and case studies
+Easy-to-find contact information
+Industry-specific expertise highlighted
+Opportunities to Differentiate
+More interactive quote/estimation tools
+Better mobile experience
+More comprehensive resource/blog section
+Client portal for project management
+Clearer pricing transparency
+Stronger visual portfolio presentation
+More detailed process explanation
+Video content (explainers, testimonials)
+Launch Checklist
+Domain and hosting configured
+SSL certificate installed
+All pages developed and tested
+Contact forms working and tested
+Mobile responsiveness verified
+Page speed optimized
+SEO elements in place
+Analytics and tracking installed
+Legal pages added (Privacy Policy, Terms)
+Cross-browser testing completed
+404 error page created
+Sitemap submitted to Google
+Social media profiles linked
+Final content review completed
